@@ -1,0 +1,13 @@
+.env
+.vectorstore/
+__pycache__/
+*.pyc
+.venv/
+venv/
+# trained models and datasets are large: keep them out of git
+models/*.keras
+models/*.h5
+data/
+hardware/gateway/secrets.h
+.ipynb_checkpoints/
+.DS_Store

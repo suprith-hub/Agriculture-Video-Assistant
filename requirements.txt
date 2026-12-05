@@ -1,0 +1,15 @@
+# Core
+numpy>=1.24
+opencv-python-headless>=4.8
+tensorflow>=2.15          # classifier training/inference (Keras 2 or 3)
+gradio>=4.44              # web UI (chatbot type="messages")
+python-dotenv>=1.0
+
+# LLM + retrieval (PDF-grounded answers)
+langchain-core>=0.2
+langchain-openai>=0.1
+langchain-community>=0.2
+langchain-chroma>=0.1
+langchain-text-splitters>=0.2
+chromadb>=0.5
+pypdf>=4.0
